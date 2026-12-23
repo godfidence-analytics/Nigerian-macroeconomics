@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Period,Missing Values,Duplicates,Missing Percentage,Quality Status
+nigeria_cpi_monthly,108,6,2015-01 to 2023-12,0,0,0.0,PASS
+worldbank_nigeria_annual_full,9,28,2015 to 2023,22,0,8.73,REVIEW
+nigeria_oil_production_monthly,108,7,2015-01 to 2023-12,0,0,0.0,PASS
+nigeria_state_unemployment_2023,37,12,Cross-section / Not identified,0,0,0.0,PASS
+nigeria_master_quarterly_panel,36,35,2015-Q1 to 2023-Q4,12,0,0.95,REVIEW
+nigeria_labour_force_quarterly,8,13,2022-Q1 to 2023-Q4,0,0,0.0,PASS
+brent_crude_monthly,108,6,2015-01 to 2023-12,0,0,0.0,PASS
